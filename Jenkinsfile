@@ -1,8 +1,9 @@
-@Library('Jenkins-shared-library') _
+@Library('my-shared-library') _
 
-mlModelPipeline(
-    appName: 'property-recommendation-engine-k-means-cosine-similarity',
-    hfRepo: 'saaymo/Property-Recommendation-Engine-K-MEANS-Cosine-Similarity',
+pythonPipeline(
+    dockerUser: 'junaiduthman',
+    appName: 'property-recommendation-engine',
+    hfRepo: 'JunaidUTH/property-recommendation-engine',
     modelFiles: [
         [name: 'k_means_model.pkl', targetDir: 'model/models'],
         [name: 'preprocessor.pkl', targetDir: 'model/models'],
