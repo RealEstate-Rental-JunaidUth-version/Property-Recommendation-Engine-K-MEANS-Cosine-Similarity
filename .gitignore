@@ -3,3 +3,7 @@ __pycache__/
 *.pyc
 .env
 properties_data.csv
+*.pkl
+*.npy
+*.csv
+data/
