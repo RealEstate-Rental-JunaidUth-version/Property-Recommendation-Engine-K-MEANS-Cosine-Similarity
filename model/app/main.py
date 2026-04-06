@@ -49,6 +49,10 @@ def recommend_properties(query: UserQuery):
         print(f"Error during recommendation: {e}")
         raise HTTPException(status_code=500, detail="Internal error during recommendation calculation.")
 
+import os
+
 if __name__ == "__main__":
     import uvicorn
-    uvicorn.run(app, host="0.0.0.0", port=5000)
+    # Get port from environment variable, default to 5000
+    port = int(os.getenv("PORT", 5000))
+    uvicorn.run(app, host="0.0.0.0", port=port)
